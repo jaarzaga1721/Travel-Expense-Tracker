@@ -1,0 +1,16 @@
+{
+  "enabled": true,
+  "name": "Steering Compliance Check",
+  "description": "Before implementing any new feature, verify that the solution follows the steering document, confirm tech stack and architecture rules are respected, and ensure no non-goals are introduced",
+  "version": "1",
+  "when": {
+    "type": "preToolUse",
+    "toolTypes": [
+      "write"
+    ]
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "Before proceeding with this write operation, verify: 1) Does this follow the steering document rules? 2) Are tech stack and architecture rules respected (Vue 3 Composition API, business logic in composables, localStorage persistence, no router)? 3) Are any non-goals being introduced (no auth, backend, multi-trip, testing)?"
+  }
+}

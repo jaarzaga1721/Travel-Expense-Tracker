@@ -1,0 +1,13 @@
+{
+  "enabled": true,
+  "name": "Demo Readiness Check",
+  "description": "Before final demo, ensure no console errors, verify localStorage persistence works, confirm all CRUD operations function correctly, and confirm pie chart updates correctly",
+  "version": "1",
+  "when": {
+    "type": "userTriggered"
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "Perform a demo readiness check: 1) Check for console errors in the code, 2) Verify localStorage persistence is implemented correctly, 3) Confirm all CRUD operations (create, read, update, delete expenses) are functional, 4) Verify the pie chart updates correctly when expenses change. Report any issues found."
+  }
+}
